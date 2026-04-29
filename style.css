@@ -1,0 +1,179 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+#navegacion{
+    margin: auto;
+    width: 500px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/*Quitar las viñetas*/
+UL LI{
+    list-style: none;
+}
+
+/*Estilo para los menus*/
+UL LI a{
+    text-decoration: none;
+    background-color: rgb(17, 94, 6);
+    color: rgb(233, 233, 233);
+    padding: 10px; 
+    display: block;
+    padding: 10px 15px;
+}
+
+UL LI a:hover{
+    background-color: rgb(91, 91, 95);
+}
+
+body{
+    background-color: rgb(248, 221, 101);
+}
+
+UL>LI{
+    float: left;
+    position: relative;
+}
+
+UL LI UL LI{
+    float: none;
+}
+
+UL LI UL{
+    display: none;
+    position: absolute;
+    min-width: 140px;
+}
+
+UL LI:hover>UL{
+    display: block;
+}
+
+UL LI UL LI{
+    position: relative;
+}
+
+UL LI UL LI UL{
+    right: -140px;
+    top: 8px;
+}
+
+header{
+    background-color: rgb(17, 94, 6);
+    height: 80px;
+    width: 100%;
+    top: 0;
+    left: 0;
+    align-items: center;
+    display: flex;
+}
+
+header navegacion{
+    display: flex;
+    gap: 100px;
+}
+ .pagina-principal{
+    margin: 0;
+    min-height: 100vh;
+    background-image: url("festival-sonideros-cenart.jpg");
+    background-size: cover;
+    background-position: top center;
+    background-repeat: no-repeat;
+}
+
+.texto-principal{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.8);
+    border: 2px solid #f7f7f7;
+    text-align: center;
+    padding: 40px 60px;
+    color: rgb(255, 255, 255);
+}
+
+.texto{
+    font-size: 50px;
+    text-align: center;
+}
+
+.texto-resumen{
+    font-size: 30px;
+    text-align: justify;
+    padding: 20px;
+}
+
+.texto-subtitulado{
+    font-size: 40px;
+}
+
+.texto-contacto{
+    font-size: 30px;
+    text-align: center;
+    padding: 20px;
+}
+
+.img{
+    alt: Descripción;
+    text-align: center;
+}
+
+.contacto {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 30px;
+}
+
+.contacto p {
+    margin: 15px 0;
+}
+
+.icono {
+    margin-right: 10px;
+    color: black;
+}
+
+.facebook {
+    color: #1877F2;
+    margin-right: 10px;
+}
+
+.gmail {
+    color: #D44638;
+    margin-right: 10px;
+}
+
+.mapa {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.mapa iframe {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.contacto-item a {
+    text-decoration: none;
+    color: black;
+    font-size: 30px;
+}
+
+.contacto-item a:hover {
+    color: #1877f2; /* azul tipo Facebook */
+}
+
+.video {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.video video {
+    width: 80%;
+    max-width: 600px;
+    border-radius: 10px;
+}
